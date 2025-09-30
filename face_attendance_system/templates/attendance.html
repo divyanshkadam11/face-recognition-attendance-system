@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Mark Attendance</h3>
+<form method="post" enctype="multipart/form-data">
+  <div class="mb-3">
+    <label>Roll Number</label><input class="form-control" name="roll" required>
+  </div>
+  <div class="mb-3">
+    <label>Lecture Name</label><input class="form-control" name="lecture" required>
+  </div>
+  <div class="mb-3">
+    <label>Face Image</label><input class="form-control" type="file" name="faceimg" accept="image/*" required>
+  </div>
+  <button class="btn btn-success" type="submit">Mark Attendance</button>
+</form>
+{% endblock %}

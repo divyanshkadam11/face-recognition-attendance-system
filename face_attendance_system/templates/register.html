@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Student Registration</h3>
+<form method="post" enctype="multipart/form-data">
+  <div class="mb-3">
+    <label>Name</label><input class="form-control" name="name" required>
+  </div>
+  <div class="mb-3">
+    <label>Roll Number</label><input class="form-control" name="roll" required>
+  </div>
+  <div class="mb-3">
+    <label>Email</label><input class="form-control" name="email" required type="email">
+  </div>
+  <div class="mb-3">
+    <label>Face Image</label><input class="form-control" type="file" name="faceimg" accept="image/*" required>
+  </div>
+  <button class="btn btn-primary" type="submit">Register</button>
+</form>
+{% endblock %}

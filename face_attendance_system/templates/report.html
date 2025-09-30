@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Monthly Attendance Report</h2>
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Name</th><th>Roll Number</th><th>Email</th><th>Lectures Attended</th><th>Attendance %</th></tr>
+  </thead>
+  <tbody>
+    {% for s in summary %}
+    <tr>
+      <td>{{ s.name }}</td>
+      <td>{{ s.roll }}</td>
+      <td>{{ s.email }}</td>
+      <td>{{ s.attended }}</td>
+      <td>{{ s.percent }}%</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
