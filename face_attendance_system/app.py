@@ -116,4 +116,8 @@ def send_alert(email, name, percent):
     mail.send(msg)
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 8080)))
+    if not os.path.exists('static/faces'):
+        os.makedirs('static/faces')
+    db.create_all()
+    app.run(debug=True)
+
